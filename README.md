@@ -1,0 +1,2 @@
+# SwVN
+Lấy file json
